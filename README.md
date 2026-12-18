@@ -6,9 +6,9 @@ An assignment project exploring continual pretraining (CPT) and QLoRA instructio
 
 ## Training and evaluation
 
-The [executed Colab notebook](https://colab.research.google.com/drive/1HEVdXUDA7SqJjuG-7Vo8oOolyScfBQp2) contains the training and evaluation outputs. It reuses a prepared corpus and instruction dataset; preprocessing is recorded in the [source notebook](https://colab.research.google.com/drive/1VKaxjYxmYmKG-5GN0Ah1DJg-in1h1lra). Access to these notebooks depends on Google Drive permissions.
+The [executed training notebook](notebooks/Assignment_1A_clean_run.ipynb) contains the fresh training and evaluation outputs. It reuses a prepared corpus and instruction dataset; extraction, cleaning, packing and instruction-data creation are recorded in the [historical source notebook](notebooks/Assignment_1A_source.ipynb). The source notebook also contains earlier runs, duplicate cells and unfinished inference placeholders; use the fresh notebook for the results reported below. The [Colab copy](https://colab.research.google.com/drive/1HEVdXUDA7SqJjuG-7Vo8oOolyScfBQp2) and its required files require Drive access.
 
-The fresh CPT run completed 619 optimizer steps. Held-out domain perplexity fell from 13.622 to 8.654. Adapter B training completed 201 steps; on 50 held-out pairs, ROUGE-L F1 increased from 0.120 to 0.170 and number recall from 0.042 to 0.187. These limited metrics do not establish factual correctness. The model produced incorrect regulatory claims in qualitative tests, and one of three general-knowledge prompts showed degradation.
+The fresh CPT run completed 619 optimizer steps. The requested 5% warmup was skipped by the installed Transformers version, as shown in the notebook output. Held-out domain perplexity fell from 13.622 to 8.654. Adapter B training completed 201 steps; on 50 held-out pairs, ROUGE-L F1 increased from 0.120 to 0.170 and number recall from 0.042 to 0.187. These limited metrics do not establish factual correctness. The model produced incorrect regulatory claims in qualitative tests, and one of three general-knowledge prompts showed degradation.
 
 The live demonstration used the recovered CPT checkpoint at step 618 together with an adapter from an earlier run because the fresh final checkpoint and adapter had not synced. Its results can therefore differ from the notebook's final evaluation.
 
@@ -42,4 +42,5 @@ Loading on CPU may take time and responses can be slow. CUDA or Apple Silicon MP
 
 - `app.py` — Streamlit chat interface and model loading.
 - `requirements.txt` — Python dependencies.
-- The notebooks, corpus, datasets, checkpoints, and generated artifacts remain in Drive; they are not committed here.
+- `notebooks/` — executed fresh run and historical preprocessing/source notebook, including outputs. The fresh repository copy omits temporary chat-launch and diagnostic cells.
+- The corpus, datasets, checkpoints and other generated artifacts remain in Drive; they are not committed here.
