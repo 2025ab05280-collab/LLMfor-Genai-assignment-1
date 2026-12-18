@@ -4,6 +4,10 @@ An assignment project exploring continual pretraining (CPT) and QLoRA instructio
 
 **Research demo:** generated answers and citations can be wrong. Verify every claim against the relevant primary source; do not use this as a compliance authority.
 
+## Revised dataset and rerun status
+
+The [revised notebook](notebooks/Assignment_1A_revised_unexecuted.ipynb) and [preparation code](revised/) are provided for a new run on the 594-pair machine-screened subset. This notebook has **not been executed** on that subset. The existing metrics below describe the original 1,332-pair run only. The revised subset requires source review: 120 of 594 responses begin with the same two-word prefix, and sampled answers include source-like wording and citation questions. Its corpus, JSONL, review worksheet and dependencies are provided in the reviewed package in the shared Drive folder; the public repository does not include those data files. Extract the package into the notebook's configured Drive path before running. A CUDA GPU and sufficient persistent storage are required.
+
 ## Training and evaluation
 
 The [executed training notebook](notebooks/Assignment_1A_clean_run.ipynb) contains the fresh training and evaluation outputs. It reuses a prepared corpus and instruction dataset; extraction, cleaning, packing and instruction-data creation are recorded in the [historical source notebook](notebooks/Assignment_1A_source.ipynb). The source notebook also contains earlier runs, duplicate cells and unfinished inference placeholders; use the fresh notebook for the results reported below. The [Colab copy](https://colab.research.google.com/drive/1HEVdXUDA7SqJjuG-7Vo8oOolyScfBQp2) and its required files require Drive access.

@@ -1,0 +1,107 @@
+{
+  "dataset": "revised machine-screened subset",
+  "pairs": 594,
+  "sources": 115,
+  "regulators": {
+    "fatf": 83,
+    "bis": 121,
+    "irdai": 142,
+    "sebi": 111,
+    "rbi": 137
+  },
+  "minimum_response_words": 30,
+  "under_30_words": 0,
+  "question_prefixes_top_10": [
+    [
+      "what are the",
+      110
+    ],
+    [
+      "what is the",
+      81
+    ],
+    [
+      "how is the",
+      8
+    ],
+    [
+      "what types of",
+      7
+    ],
+    [
+      "how is a",
+      6
+    ],
+    [
+      "how does the",
+      5
+    ],
+    [
+      "under what circumstances",
+      5
+    ],
+    [
+      "how frequently must",
+      5
+    ],
+    [
+      "under what conditions",
+      4
+    ],
+    [
+      "what specific information",
+      4
+    ]
+  ],
+  "response_prefixes_top_10": [
+    [
+      "per irdai",
+      120
+    ],
+    [
+      "per sebi",
+      108
+    ],
+    [
+      "per fatf",
+      81
+    ],
+    [
+      "per the",
+      78
+    ],
+    [
+      "per basel",
+      68
+    ],
+    [
+      "per rbi",
+      52
+    ],
+    [
+      "per insurance",
+      20
+    ],
+    [
+      "per reserve",
+      13
+    ],
+    [
+      "per fsi",
+      8
+    ],
+    [
+      "under the",
+      7
+    ]
+  ],
+  "response_prefixes_over_20_percent": [
+    [
+      "per irdai",
+      120,
+      0.202
+    ]
+  ],
+  "question_prefixes_over_20_percent": [],
+  "note": "Prefix counts are heuristic indicators, not complete template classification. Automated screening does not establish quality."
+}
